@@ -2,16 +2,18 @@
 
 An AllJoyn interface is represented as an array of Strings. The first entry of the array defines the interface name. Subsequent entries define the Properties, Signals, and Methods. To distinguish these three different types of entries, the plugin uses a preceding '@', '!', or '?' respectively. 
 
-Parameters of a Method or signal are defined using the following format: The parameter name (which is optional), followed by an '<' or '>', then followed by one or more characters defining the parameter type. Using a '<' specifies the parameter as being in the in direction whereas an '>' means the parameter is in the out direction. In other words, '<' parameters are input parameters in the regular sense; whereas '>' parameters are mutable parameters used like return values. E.g.
+Parameters of a Method or signal are defined using the following format: The parameter name (which is optional), followed by an '<' or '>', then followed by one or more characters defining the parameter type. Using a '<' specifies the parameter as being in the in direction whereas an '>' means the parameter is in the out direction. In other words, '<' parameters are input parameters in the regular sense; whereas '>' parameters are mutable parameters used like return values. 
 
+Example:
 ```javascript
 '?TransitionLampState Timestamp<t NewState<a{sv} TransitionPeriod<u LampResponseCode>u'
 ```
 
 This code snippet defines a Method named TransitionLampState. The Method takes 4 parameters; the three input parameters TimeStamp (of type unsigned 64-bit integer), NewState (of type map of string variants), and TransitionPeriod (of type unsigned 32-bit integer), and 1 output parameter LampResponseCode (of type unsigned 32-bit integer).
 
-In the context of Properties, using an '>' specifies a parameter as readable, using an '<' specifies a parameter as writable, and using an '=' specifies a parameter as read-writeable. E.g.
-   
+In the context of Properties, using an '>' specifies a parameter as readable, using an '<' specifies a parameter as writable, and using an '=' specifies a parameter as read-writeable. 
+
+Example:   
 ```javascript
 '@Version >u',
 '@Wattage =u'
@@ -52,8 +54,6 @@ var lampStateInterface =
 
 ### Useful Reference for Parameter Types
 https://allseenalliance.org/docs/api/java/org/alljoyn/bus/annotation/Signature.html
-
-![](https://files.slack.com/files-pri/T025M12LX-F045HF613/screen_shot_2015-03-25_at_11.14.02_am__2_.png)
 
 ###Targeting an interface's method/signal/property
 Many of the plugin's methods require an `indexList` parameter which is used to identify which interface and which method/signal/property of the interface the method will target.  
