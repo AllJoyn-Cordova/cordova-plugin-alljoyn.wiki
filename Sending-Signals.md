@@ -1,3 +1,4 @@
+###Sessionless Signal
 To send a signal, use the sendSignal method in the bus class.  Its signature looks like this: 
 
 ```javascript
@@ -18,9 +19,8 @@ The fourth parameter is a string representing the types of parameters which will
 ####parameters
 An array containing the parameters to be sent. 
 
-Of course, using the bus to send a signal means you are sending a **sessionless signal**.
-
-To send a signal as part of a session use the sendSignal method in the session class: 
+###Session Signal
+Using the bus to send a signal means you are sending a **sessionless signal**. To send a signal as part of a session use the sendSignal method in the session class: 
 
 ```javascript
 session.sendSignal(sendSignalSuccess, sendSignalError, destination, path, indexList, inParameterType, parameters)
