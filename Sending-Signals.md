@@ -10,10 +10,10 @@ The first parameter is the success callback.
 The second parameter is the failure callback.
 
 ####indexList
-The third parameter is an array with four elements, each of which is an array index.  Together, they are used to locate the signature (e.g. `“!Chat str>s”`) of the signal to be sent.  ([details](https://github.com/SNASW/Web-Psychic-MeshPj-Tools/wiki#targeting-an-interfaces-methodsignalproperty))
+The third parameter is an array with four elements, each of which is an array index.  Together, they are used to locate the signature (e.g. `“!Chat str>s”`) of the signal to be sent.  ([details](https://github.com/AllJoyn-Cordova/cordova-plugin-alljoyn/wiki/Interfaces#targeting-an-interfaces-methodsignalproperty))
 
 ####inParameterType
-The fourth parameter is a string representing the types of parameters which will be sent with the notification.   It take the type codes for each of the signal's output parameters and concatenate them together. ([details](https://github.com/SNASW/Web-Psychic-MeshPj-Tools/wiki#useful-reference-for-parameter-types))
+The fourth parameter is a string representing the types of parameters which will be sent with the notification.   It take the type codes for each of the signal's output parameters and concatenate them together. ([details](https://github.com/AllJoyn-Cordova/cordova-plugin-alljoyn/wiki/Interfaces#useful-reference-for-parameter-types))
 
 ####parameters
 An array containing the parameters to be sent. 
