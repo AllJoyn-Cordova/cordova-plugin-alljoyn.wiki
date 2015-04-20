@@ -7,7 +7,7 @@ addListener: function(indexList, responseType, listener)
 ```
 
 ####indexList
-The indexList is the four-element integer array pointing to the application/proxy-object list, the AllJoyn object index, the interface index, and the interface method/signal index respectively ((details)[https://github.com/AllJoyn-Cordova/cordova-plugin-alljoyn/wiki/Interfaces#targeting-an-interfaces-methodsignalproperty]). 
+The indexList is the four-element integer array pointing to the application/proxy-object list, the AllJoyn object index, the interface index, and the interface method/signal index respectively ([details](https://github.com/AllJoyn-Cordova/cordova-plugin-alljoyn/wiki/Interfaces#targeting-an-interfaces-methodsignalproperty)). 
 
 ####responseType
 The responseType is a string representing the signal/method type signature. In the case of a signal, this will be a concatenation of all the output types. In the case of adding a listener for a method, this will be a concatenation of all the input parameter types.
