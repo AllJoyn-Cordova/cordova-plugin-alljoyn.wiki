@@ -16,7 +16,7 @@ var aProxyObject = {
 }
 ```
 
-The path is a string of the form `'/a/b'` which should be unique within the app.  `interfaces` is a null-terminated array of [interface arrays](https://github.com/SNASW/Web-Psychic-MeshPj-Tools/wiki#defining-an-interface).
+The path is a string of the form `'/a/b'` which should be unique within the app.  `interfaces` is a null-terminated array of [interfaces](https://github.com/AllJoyn-Cordova/cordova-plugin-alljoyn/wiki/Interfaces).
 
 e.g.
 
