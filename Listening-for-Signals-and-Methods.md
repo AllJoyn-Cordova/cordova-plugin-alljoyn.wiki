@@ -1,4 +1,4 @@
-After getting a reference to the AllJoyn bus, listeners can be added to AllJoyn object signals and/or methods in order to respond to a client sending that signal or calling that method. 
+After getting a reference to the AllJoyn bus, listeners can be added to AllJoyn session signals and/or methods in order to respond to a client sending that signal or calling that method.  Listening to bus signals is not covered here.
 
 Within the AllJoyn bus definition, the method to add a listener has the following signature:
 
